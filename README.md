@@ -17,7 +17,7 @@ This program is a Connect 4 game made in Python with Pygame, where you play agai
 
 ## Installation and How to Run
 
-Install Python 3, then run `pip install pygame` in a terminal. Download this project from the phase-2 branch, open a terminal in its folder, and run `python connect_4.py` to start the game.
+Install Python 3, then run `pip install pygame` in a terminal. Download this project from the main branch, open a terminal in its folder, and run `python connect_4.py` to start the game.
 
 ## Controls and How to Play
 
