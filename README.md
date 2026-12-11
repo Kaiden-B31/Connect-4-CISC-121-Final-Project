@@ -1,6 +1,6 @@
 # Connect 4 with AI
 
-**Demo video:** Watch the demo
+**Demo video:** [Watch the demo](https://github.com/Kaiden-B31/Connect-4-CISC-121-Final-Project/raw/main/demo.mp4)
 
 ## Description
 
